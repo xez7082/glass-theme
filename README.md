@@ -1,8 +1,10 @@
-# 💎 Glassmorphism Blue Neon Theme
+# 💎 Nexus Glass
 
 [![Discord](https://img.shields.io/discord/1586764429154975865?color=7289da&logo=discord&logoColor=white)](https://discord.gg/KV7V337FuM)
 
 > 💬 **Une question, une idée, un bug ?** Rejoignez le Discord Nexus : https://discord.gg/KV7V337FuM
+
+*Anciennement « Glassmorphism Blue Neon ».*
 
 [![HACS](https://img.shields.io/badge/HACS-Default-blue.svg)](https://github.com/hacs/integration)
 ![Version](https://img.shields.io/github/v/release/xez7082/glass-theme?include_prereleases)
