@@ -8,6 +8,10 @@
 
 *Anciennement « Glassmorphism Blue Neon ».*
 
+<img src="img/apercu.jpg" alt="Panneaux de verre dépoli sur un fond néon bleu, cyan et violet" width="60%" />
+
+*L’ambiance du thème : verre dépoli et néon. C’est le fond d’écran fourni, pas une capture de tableau de bord.*
+
 [![HACS](https://img.shields.io/badge/HACS-Default-blue.svg)](https://github.com/hacs/integration)
 [![License](https://img.shields.io/badge/Licence-MIT-green)](LICENSE)
 [![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/xez7082/glass-theme/graphs/commit-activity)
